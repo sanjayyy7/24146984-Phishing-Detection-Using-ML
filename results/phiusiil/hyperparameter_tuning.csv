@@ -1,0 +1,5 @@
+model,best_params,tuning_cv_f1,tuning_folds
+Logistic Regression,{'logisticregression__C': 1.0},0.9916228430356026,3
+Decision Tree,"{'max_depth': 12, 'min_samples_leaf': 5}",0.9938536058926234,3
+Random Forest,"{'max_depth': None, 'min_samples_leaf': 2}",0.9943094314098427,3
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 5}",0.9941261541528094,3

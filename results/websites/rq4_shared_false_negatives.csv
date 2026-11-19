@@ -1,0 +1,7 @@
+dataset,model_a,model_b,both_missed,either_missed,missed_set_jaccard
+websites,Logistic Regression,Decision Tree,30,77,0.38961038961038963
+websites,Logistic Regression,Random Forest,41,61,0.6721311475409836
+websites,Logistic Regression,XGBoost,26,60,0.43333333333333335
+websites,Decision Tree,Random Forest,33,70,0.4714285714285714
+websites,Decision Tree,XGBoost,23,64,0.359375
+websites,Random Forest,XGBoost,30,52,0.5769230769230769

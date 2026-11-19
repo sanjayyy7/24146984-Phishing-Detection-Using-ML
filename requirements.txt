@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+xgboost
+# Install tldextract only if it was in the original environment.

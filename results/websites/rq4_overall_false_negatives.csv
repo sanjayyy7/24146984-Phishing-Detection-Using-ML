@@ -1,0 +1,5 @@
+dataset,model,phishing_test_samples,false_negatives,false_negative_rate
+websites,Logistic Regression,604,53,0.08774834437086093
+websites,Decision Tree,604,54,0.08940397350993377
+websites,Random Forest,604,49,0.08112582781456953
+websites,XGBoost,604,33,0.054635761589403975

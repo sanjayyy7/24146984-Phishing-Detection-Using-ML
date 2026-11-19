@@ -1,0 +1,5 @@
+model,selected_threshold,selection_rule,max_validation_fpr,validation_recall,validation_fpr,validation_f1
+Logistic Regression,0.7,maximum_validation_recall_subject_to_fpr_at_most_0.05,0.05,0.8385093167701864,0.04856512141280353,0.8901098901098901
+Decision Tree,0.7,maximum_validation_recall_subject_to_fpr_at_most_0.05,0.05,0.8467908902691511,0.046357615894039736,0.895947426067908
+Random Forest,0.5,maximum_validation_recall_subject_to_fpr_at_most_0.05,0.05,0.9296066252587992,0.046357615894039736,0.9422875131164743
+XGBoost,0.5,maximum_validation_recall_subject_to_fpr_at_most_0.05,0.05,0.9358178053830227,0.04415011037527594,0.9465968586387434

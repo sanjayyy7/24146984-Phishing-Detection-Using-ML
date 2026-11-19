@@ -1,0 +1,9 @@
+model,evaluation,threshold,diagnostic_type,train_fitted_validation_recall,train_fitted_validation_fpr,dev_refitted_in_sample_recall,dev_refitted_in_sample_fpr
+Logistic Regression,default_0.50,0.5,in_sample_refit_comparison_not_independent,0.9047619047619048,0.0706401766004415,0.906832298136646,0.0684326710816777
+Logistic Regression,validation_selected,0.7,in_sample_refit_comparison_not_independent,0.8385093167701864,0.04856512141280353,0.84472049689441,0.046357615894039736
+Decision Tree,default_0.50,0.5,in_sample_refit_comparison_not_independent,0.9130434782608695,0.08167770419426049,0.9192546583850931,0.0640176600441501
+Decision Tree,validation_selected,0.7,in_sample_refit_comparison_not_independent,0.8467908902691511,0.046357615894039736,0.855072463768116,0.03090507726269316
+Random Forest,default_0.50,0.5,in_sample_refit_comparison_not_independent,0.9296066252587992,0.046357615894039736,0.9544513457556936,0.03532008830022075
+Random Forest,validation_selected,0.5,in_sample_refit_comparison_not_independent,0.9296066252587992,0.046357615894039736,0.9544513457556936,0.03532008830022075
+XGBoost,default_0.50,0.5,in_sample_refit_comparison_not_independent,0.9358178053830227,0.04415011037527594,0.9648033126293996,0.03090507726269316
+XGBoost,validation_selected,0.5,in_sample_refit_comparison_not_independent,0.9358178053830227,0.04415011037527594,0.9648033126293996,0.03090507726269316

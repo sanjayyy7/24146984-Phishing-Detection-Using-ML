@@ -1,0 +1,5 @@
+dataset,model,phishing_test_samples,false_negatives,false_negative_rate
+phiusiil,Logistic Regression,3414,46,0.013473930872876391
+phiusiil,Decision Tree,3414,34,0.00995899238429994
+phiusiil,Random Forest,3414,31,0.00908025776215583
+phiusiil,XGBoost,3414,34,0.00995899238429994

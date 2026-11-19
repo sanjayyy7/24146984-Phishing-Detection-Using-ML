@@ -1,0 +1,31 @@
+feature,method,definition,dataset
+having_IP_Address,coded feature value,"-1, 1",websites
+URL_Length,coded feature value,"-1, 0, 1",websites
+Shortining_Service,coded feature value,"-1, 1",websites
+having_At_Symbol,coded feature value,"-1, 1",websites
+double_slash_redirecting,coded feature value,"-1, 1",websites
+Prefix_Suffix,coded feature value,"-1, 1",websites
+having_Sub_Domain,coded feature value,"-1, 0, 1",websites
+SSLfinal_State,coded feature value,"-1, 0, 1",websites
+Domain_registeration_length,coded feature value,"-1, 1",websites
+Favicon,coded feature value,"-1, 1",websites
+port,coded feature value,"-1, 1",websites
+HTTPS_token,coded feature value,"-1, 1",websites
+Request_URL,coded feature value,"-1, 1",websites
+URL_of_Anchor,coded feature value,"-1, 0, 1",websites
+Links_in_tags,coded feature value,"-1, 0, 1",websites
+SFH,coded feature value,"-1, 0, 1",websites
+Submitting_to_email,coded feature value,"-1, 1",websites
+Abnormal_URL,coded feature value,"-1, 1",websites
+Redirect,coded feature value,"0, 1",websites
+on_mouseover,coded feature value,"-1, 1",websites
+RightClick,coded feature value,"-1, 1",websites
+popUpWidnow,coded feature value,"-1, 1",websites
+Iframe,coded feature value,"-1, 1",websites
+age_of_domain,coded feature value,"-1, 1",websites
+DNSRecord,coded feature value,"-1, 1",websites
+web_traffic,coded feature value,"-1, 0, 1",websites
+Page_Rank,coded feature value,"-1, 1",websites
+Google_Index,coded feature value,"-1, 1",websites
+Links_pointing_to_page,coded feature value,"-1, 0, 1",websites
+Statistical_report,coded feature value,"-1, 1",websites

@@ -1,0 +1,7 @@
+dataset,model_a,model_b,both_missed,either_missed,missed_set_jaccard
+phiusiil,Logistic Regression,Decision Tree,31,49,0.6326530612244898
+phiusiil,Logistic Regression,Random Forest,30,47,0.6382978723404256
+phiusiil,Logistic Regression,XGBoost,33,47,0.7021276595744681
+phiusiil,Decision Tree,Random Forest,30,35,0.8571428571428571
+phiusiil,Decision Tree,XGBoost,31,37,0.8378378378378378
+phiusiil,Random Forest,XGBoost,30,35,0.8571428571428571

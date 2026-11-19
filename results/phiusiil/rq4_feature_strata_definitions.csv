@@ -1,0 +1,19 @@
+feature,method,definition,dataset
+url_length,development-phishing quantile bin,"development phishing terciles: 28, 42",phiusiil
+hostname_length,development-phishing quantile bin,"development phishing terciles: 18, 26",phiusiil
+path_length,development-phishing quantile bin,"development phishing terciles: 0, 1",phiusiil
+query_length,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+dot_count,development-phishing quantile bin,development phishing median/quantile: 2,phiusiil
+hyphen_count,development-phishing quantile bin,"development phishing terciles: 0, 1",phiusiil
+slash_count,development-phishing quantile bin,"development phishing terciles: 2, 3",phiusiil
+digit_count,development-phishing quantile bin,"development phishing terciles: 0, 3",phiusiil
+at_count,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+question_count,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+equal_count,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+percent_count,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+underscore_count,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+subdomain_proxy,development-phishing quantile bin,development phishing median/quantile: 1,phiusiil
+uses_https,binary feature value,"0, 1",phiusiil
+host_is_ipv4,binary feature value,"0, 1",phiusiil
+suspicious_word_count,development-phishing quantile bin,development phishing median/quantile: 0,phiusiil
+url_entropy,development-phishing quantile bin,"development phishing terciles: 3.9182084, 4.2178591",phiusiil
